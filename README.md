@@ -40,8 +40,8 @@
 
 
 
-### Name:Sanjai.K
-### Register Number:26011808 
+### Name: GOKUL RAJ B
+### Register Number: 26018129
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
